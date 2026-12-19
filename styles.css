@@ -628,3 +628,35 @@ th{background:var(--surface-2); color:var(--ink)}
 /* t226 (14-sep-2026): en iPhone/iPad (html.es-ios, lo pone site.js) el botón grande dice «Descargar en el App Store» y el badge
    oficial sigue en la fila; el texto es más largo, así que baja un poco de tamaño para caber en una sola línea a 320 px. */
 html.es-ios .btn-hero{font-size:1.02rem; padding:1rem 1.6rem; white-space:nowrap}
+
+/* ============================================================================
+   19-dic-2026 · menos texto (como en la app): puntos con icono, lista corta, tarjetas de
+   simuladores, etiqueta de frecuencia y video cuadrado del cofre nuevo. Sin vidrio ni desenfoque nuevos.
+   ========================================================================== */
+.cf-puntos{list-style:none; margin:0; padding:0; display:grid; gap:1.1rem}
+.cf-puntos li{display:grid; grid-template-columns:56px 1fr; gap:.9rem; align-items:center}
+.cf-puntos img{width:56px; height:56px; object-fit:contain}
+.cf-puntos h3{font-family:var(--fuente-display); font-size:1.08rem; font-weight:900; margin:0 0 .15rem}
+.cf-puntos p{margin:0; color:var(--soft); font-size:.95rem; line-height:1.5}
+.cf-frecuencia{display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; color:var(--soft); font-weight:700; margin-top:1.1rem}
+.etq-frecuencia{background:#FFC800; color:#4a3300; border-radius:999px; padding:.28rem .75rem; font-size:.8rem; font-weight:900}
+.cf-lista{list-style:none; margin:0; padding:0; display:grid; gap:.7rem}
+.cf-lista li{position:relative; padding:.85rem 1rem .85rem 2.8rem; background:var(--surface); border:2px solid var(--line); border-radius:var(--radio-chico); font-weight:800; color:var(--ink)}
+.cf-lista li::before{content:'✓'; position:absolute; left:1rem; top:50%; transform:translateY(-50%); color:var(--verde); font-weight:900}
+.cf-boss h3{font-family:var(--fuente-display); font-weight:900; margin:0 0 .2rem; font-size:1.25rem}
+.chips-centro{justify-content:center; margin-top:1.4rem}
+.chips-centro span{font-size:.86rem; color:var(--ink)}
+.sim-tarjetas{display:grid; gap:.8rem}
+.sim-tarjeta{position:relative; background:var(--surface); border:2px solid var(--line); border-radius:var(--radio); padding:1rem 1.1rem}
+.sim-tarjeta.destacada{border-color:var(--oro)}
+.sim-tarjeta h3{font-family:var(--fuente-display); font-weight:900; font-size:1.1rem; margin:0 0 .25rem}
+.sim-tarjeta p{margin:.25rem 0 0; color:var(--soft); font-size:.92rem; line-height:1.5}
+.sim-cifras{display:flex; flex-wrap:wrap; gap:.4rem 1.2rem}
+.sim-cifras span{font-weight:700}
+.sim-cifras b{font-family:var(--fuente-display); font-weight:900; font-size:1.5rem; color:var(--ink); font-variant-numeric:tabular-nums}
+.pill-premium{position:absolute; top:.9rem; right:1rem; background:#1CB0F6; color:#fff; border-radius:999px; padding:.18rem .6rem; font-size:.7rem; font-weight:900; letter-spacing:.04em; text-transform:uppercase}
+.cf-gratis{margin-top:1rem; color:var(--soft); font-size:.92rem}
+.cf-gratis a{font-weight:800}
+.video-marco{max-width:420px}
+.video-cofre{background:#F4F7FB; border:1px solid var(--line)}
+.brand img{border-radius:8px}
