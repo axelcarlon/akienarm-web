@@ -660,3 +660,139 @@ html.es-ios .btn-hero{font-size:1.02rem; padding:1rem 1.6rem; white-space:nowrap
 .video-marco{max-width:420px}
 .video-cofre{background:#F4F7FB; border:1px solid var(--line)}
 .brand img{border-radius:8px}
+
+/* ============================================================================
+   t324 (19-dic-2026) · EL SITIO CON EL ASPECTO DE LA APP, DE LA FICHA DE LA TIENDA
+   Y DE LA IMAGEN PARA COMPARTIR (og-image-v3): color plano, titular corto en blanco,
+   botón verde con canto y el teléfono sobre su color. Sin nebulosa, sin degradados,
+   sin desenfoque y sin modo oscuro (la app no lo tiene). Las reglas de arriba se
+   conservan; este bloque manda por ir al final.
+   ========================================================================== */
+
+/* ---- sin modo oscuro: los valores claros aunque el sistema o un valor guardado pidan oscuro ---- */
+[data-tema="dark"]{
+  --bg:#F4F7FB; --surface:#ffffff; --surface-2:#eef2f9;
+  --ink:#1f2a37; --soft:#5b6b7b; --line:#e3e8ef;
+  --glass:rgba(244,247,251,0.78); --glass-line:rgba(31,42,55,0.08);
+  --sombra:0 14px 40px rgba(31,42,55,0.10);
+  --chip-ok-bg:#eafaf2; --chip-ok-ink:#1f8a5b;
+  --aviso-bg:#fff7ed; --aviso-line:#fed7aa;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-tema="light"]){
+    --bg:#F4F7FB; --surface:#ffffff; --surface-2:#eef2f9;
+    --ink:#1f2a37; --soft:#5b6b7b; --line:#e3e8ef;
+    --glass:rgba(244,247,251,0.78); --glass-line:rgba(31,42,55,0.08);
+    --sombra:0 14px 40px rgba(31,42,55,0.10);
+    --chip-ok-bg:#eafaf2; --chip-ok-ink:#1f8a5b;
+    --aviso-bg:#fff7ed; --aviso-line:#fed7aa;
+  }
+  :root:not([data-tema="light"]) .tabla-comparativa thead th.col-aki{color:var(--verde-hondo)}
+  :root:not([data-tema="light"]) .plan.premium h3{color:var(--verde-hondo)}
+  :root:not([data-tema="light"]) .cf-boss .arte img{filter:none}
+  :root:not([data-tema="light"]) .cf-rondas b{color:var(--verde-hondo)}
+}
+[data-tema="dark"] .tabla-comparativa thead th.col-aki{color:var(--verde-hondo)}
+[data-tema="dark"] .plan.premium h3{color:var(--verde-hondo)}
+[data-tema="dark"] .cf-boss .arte img{filter:none}
+[data-tema="dark"] .cf-rondas b{color:var(--verde-hondo)}
+.tema-btn{display:none}
+
+/* ---- cabecera: lisa, sin vidrio ---- */
+header.site{background:var(--surface); border-bottom:2px solid var(--line); -webkit-backdrop-filter:none; backdrop-filter:none}
+header.site.sobre-hero{background:transparent; border-color:transparent}
+header.site.sobre-hero .brand,header.site.sobre-hero .brand b{color:#fff}
+header.site.sobre-hero nav.site a:not(.cta-header){color:#fff}
+header.site.sobre-hero nav.site a:not(.cta-header):hover{color:#fff; text-decoration:underline}
+header.site.sobre-hero nav.site .menu-lista a:not(.cta-header){color:var(--ink)}
+header.site.sobre-hero nav.site .menu-lista a:not(.cta-header):hover{color:var(--ink); background:var(--surface-2); text-decoration:none}
+header.site.sobre-hero .menu-btn{background:rgba(255,255,255,0.16); border-color:rgba(255,255,255,0.42); color:#fff}
+header.site.sobre-hero .menu-btn:hover{color:#fff}
+.cta-header{box-shadow:0 3px 0 var(--verde-hondo)}
+.progreso{background:var(--verde)}
+
+/* ---- inicio: el índigo plano de la imagen para compartir ---- */
+.hero{background:var(--violeta); color:#fff; min-height:0; padding:6.2rem 1.2rem 3.2rem}
+.hero-nebulosa,.hero-aurora,.hero-estrellas,.hero-particulas,.hero-glow,.hero-cursor-glow,.hero-cue{display:none}
+.hero-aki-wrap{background:rgba(255,255,255,0.14); border-radius:50%; padding:clamp(.9rem,3vw,1.4rem)}
+.hero-aki{filter:none; width:min(40vw,200px)}
+.hero h1{background:none; -webkit-background-clip:border-box; background-clip:border-box; color:#fff; margin-top:1.2rem}
+.hero .tag{color:#fff; font-weight:600}
+.btn-hero{box-shadow:0 5px 0 var(--verde-hondo); transition:transform .12s var(--ease-out), box-shadow .12s var(--ease-out)}
+.btn-hero:hover{transform:translateY(-1px)}
+.btn-hero:active{transform:translateY(4px); box-shadow:0 1px 0 var(--verde-hondo)}
+.hero .anydev,.hero .anydev b{color:#fff}
+.jump{color:#fff; text-decoration:underline; text-underline-offset:3px}
+.store-web,.store-soon{border:2px solid rgba(255,255,255,0.5); background:rgba(255,255,255,0.12)}
+.store-web{border-color:#fff; background:rgba(255,255,255,0.18)}
+.store-badge:hover{transform:translateY(-1px)}
+
+/* ---- cifras: banda clara, cada número con un color de la app ---- */
+.cifras{background:var(--surface); color:var(--ink); border-bottom:2px solid var(--line); padding:2.2rem 0 2.4rem}
+.cifras::before{display:none}
+.cifra span{color:var(--soft); font-weight:700}
+.cifra b,.cifra-total b{color:#2a9d6a}
+.cifra:nth-child(2) b{color:var(--violeta)}
+.cifra:nth-child(3) b{color:#1899D6}
+.cifra:nth-child(4) b{color:#E07B00}
+
+/* ---- el teléfono sobre su color, cortado abajo, como en las capturas de la tienda ---- */
+.media .halo{display:none}
+.telefono{box-shadow:none}
+.cf-dual .media{border-radius:28px; padding:2rem 1rem 0; overflow:hidden; align-items:start; max-height:520px}
+#fichas .cf-dual .media{background:#FF9600}
+#camino .cf-dual .media{background:var(--verde)}
+#simuladores .cf-dual .media{background:var(--violeta)}
+@media (max-width:899px){ .cf-dual .media{max-height:430px} .cf-dual{gap:1.6rem} }
+
+/* ---- tarjetas y botones con canto, sin sombras difusas ---- */
+.cf-kicker .num{box-shadow:0 4px 0 var(--verde-hondo)}
+.cf-boss,.paso,.plan,.tabla-scroll{box-shadow:0 4px 0 var(--line)}
+.cf-boss,.paso{border:2px solid var(--line)}
+.plan.premium{box-shadow:0 4px 0 var(--verde-hondo)}
+.sim-tarjeta,.cf-lista li{box-shadow:0 3px 0 var(--line)}
+.sim-tarjeta.destacada{box-shadow:0 3px 0 #e0b000}
+.cf-slide img{box-shadow:none; border:2px solid var(--line)}
+.cf-boss .arte img{filter:none}
+.btn{border-radius:14px; box-shadow:0 4px 0 var(--verde-hondo)}
+.btn.alt{box-shadow:0 4px 0 #4d52c4}
+.menu-lista{box-shadow:0 4px 0 var(--line); border-width:2px}
+
+/* ---- cierre y páginas internas: color plano ---- */
+.cierre{background:var(--verde); color:#fff}
+.cierre p{color:#fff; font-weight:800}
+.cierre .btn-hero{background:#fff; color:#1f8a5b; box-shadow:0 5px 0 rgba(0,0,0,0.16)}
+.cierre .btn-hero:active{box-shadow:0 1px 0 rgba(0,0,0,0.16)}
+.cf-hero,.cf-final{background:var(--violeta)}
+
+/* ---- menos largo en celular ---- */
+@media (max-width:899px){
+  .cf-seccion{padding:2.6rem 0}
+  .cf-kicker{margin-bottom:1.5rem}
+  .feature,.planes{padding:2.8rem 0}
+  .video-marco{max-width:250px; margin:0 auto}
+}
+@media (max-width:639px){
+  /* las cuatro cifras en un renglón */
+  .cifras{padding:1.3rem 0 1.4rem}
+  .cifras .wrap{grid-template-columns:repeat(4,1fr); gap:.3rem}
+  .cifra b{font-size:1.28rem}
+  .cifra span{font-size:.72rem; margin-top:0}
+  /* el Reto: el jefe a la izquierda y las tres rondas en renglones cortos */
+  .cf-boss{grid-template-columns:84px 1fr; gap:.9rem; padding:1rem; margin-top:1.6rem; align-items:start}
+  .cf-boss .arte img{width:84px}
+  .cf-boss h3{font-size:1.05rem}
+  .cf-rondas{gap:.4rem; margin-top:.6rem}
+  .cf-rondas .ronda{display:flex; align-items:baseline; gap:.5rem; padding:.5rem .65rem}
+  .cf-rondas b{margin:0; white-space:nowrap; flex:none}
+  .cf-rondas p{font-size:.82rem; line-height:1.35}
+}
+
+/* ---- las secciones entran más rápido: sin huecos en blanco al bajar de prisa ---- */
+.reveal{transform:translateY(14px); transition-duration:.35s; transition-delay:calc(var(--i,0)*45ms)}
+.reveal.visto{transform:none}
+
+/* ---- página de puntajes: su cabecera y sus barras, de color plano ---- */
+body .pt-hero{background:var(--surface); border:2px solid var(--line); box-shadow:0 4px 0 var(--line)}
+body .pt-chip{background:var(--surface-2); border:2px solid var(--line)}
+body .pt-bar i{background:var(--verde)}
