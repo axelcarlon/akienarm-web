@@ -796,3 +796,7 @@ header.site.sobre-hero .menu-btn:hover{color:#fff}
 body .pt-hero{background:var(--surface); border:2px solid var(--line); box-shadow:0 4px 0 var(--line)}
 body .pt-chip{background:var(--surface-2); border:2px solid var(--line)}
 body .pt-bar i{background:var(--verde)}
+
+/* ---- carrusel de Aprendes haciendo (20-dic): la figura traía el margen de 40 px del navegador; sin él, en el
+   celular se asoma la siguiente pantalla y Flashcards ya no se ve corrida a la izquierda ---- */
+.cf-carrusel .cf-slide{margin:0}
